@@ -1,0 +1,32 @@
+{
+    "Nombre": "Mi Cadeteria",
+    "Telefono": 123456,
+    "ListaCadetes": [
+        {
+            "Id": 1,
+            "Nombre": "Juan",
+            "Direccion": "San Martín 1",
+            "Telefono": 1111
+        },
+        {
+            "Id": 2,
+            "Nombre": "Ana",
+            "Direccion": "Belgrano 2",
+            "Telefono": 2222
+        }
+    ],
+    "Listadopedidos": [
+        {
+            "Numero": 100,
+            "Observaciones": "Sin sal",
+            "Estado": "Pendiente",
+            "Cliente": {
+                "Nombre": "Carlos",
+                "Direccion": "Bulnes 1028",
+                "Telefono": 381304,
+                "Datosreferenciadireccion": "Casa roja"
+            },
+            "CadeteAsignado": null
+        }
+    ]
+}
