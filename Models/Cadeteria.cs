@@ -24,7 +24,7 @@ public class Cadeteria
         this.Listadopedidos = new List<Pedidos>();
     }
 
-    
+
 
     public int JornalACobrar(int idCadete)
     {
@@ -32,7 +32,9 @@ public class Cadeteria
 
         foreach (var pedido in Listadopedidos)
         {
-            if (pedido.CadeteAsignado != null && pedido.CadeteAsignado.Id == idCadete)
+            if (pedido.CadeteAsignado != null &&
+             pedido.CadeteAsignado.Id == idCadete &&
+             pedido.Estado == "Entregado")
             {
                 pedidosEntregados++;
             }
@@ -43,14 +45,27 @@ public class Cadeteria
     public string GenerarInformes()
     {
         int total = 0;
-        double promedioEnviosCadete = 0;
+        int totalEnvios = 0;
+
         foreach (var cadete in ListaCadetes)
         {
-            total += JornalACobrar(cadete.Id);
-            promedioEnviosCadete += Listadopedidos.Count;
-        }
-        return "Se genero un total de: $" + total+ "Promedio de envios de cadetes: " + promedioEnviosCadete / ListaCadetes.Count;
+            int jornal = JornalACobrar(cadete.Id);
+            total += jornal;
 
+
+            int pedidosEntregados = Listadopedidos.Count(
+     p => p.CadeteAsignado != null && p.CadeteAsignado.Id == cadete.Id && p.Estado == "Entregado"
+ );
+            totalEnvios += pedidosEntregados;
+        }
+
+        double promedioEnviosCadete = 0;
+        if (ListaCadetes.Count > 0)
+        {
+            promedioEnviosCadete = (double)totalEnvios / ListaCadetes.Count;
+        }
+
+        return $"Se generó un total de: ${total} | Promedio de envíos de cadetes: {promedioEnviosCadete}";
     }
 
     public string CrearPedido(Pedidos pedido)
@@ -84,12 +99,12 @@ public class Cadeteria
 
         if (pedidoEncontrado == null)
         {
-          
+
             return "No se encontró el pedido.";
         }
         if (cadeteEncontrado == null)
         {
-           
+
             return "No se encontró el cadete.";
         }
 
@@ -114,7 +129,7 @@ public class Cadeteria
     {
         foreach (var pedido in Listadopedidos)
         {
-            if (pedido.Estado == "Pendiente")
+            if (pedido.Numero == numeroPedido)
             {
                 pedido.Estado = nuevoEstado;
                 return "El pedido de numero: " + pedido.Numero + " se encuentra en estado: " + pedido.Estado;
@@ -160,12 +175,12 @@ public class Cadeteria
 
         if (pedidoEncontrado == null)
         {
-            
+
             return "No se encontró el pedido.";
         }
         if (cadeteNuevo == null)
         {
-            
+
             return "No se encontró el cadete.";
         }
 

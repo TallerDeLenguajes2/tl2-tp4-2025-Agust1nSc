@@ -19,14 +19,19 @@
         {
             "Numero": 100,
             "Observaciones": "Sin sal",
-            "Estado": "Pendiente",
+            "Estado": "Entregado",
             "Cliente": {
                 "Nombre": "Carlos",
                 "Direccion": "Bulnes 1028",
                 "Telefono": 381304,
                 "Datosreferenciadireccion": "Casa roja"
             },
-            "CadeteAsignado": null
+            "CadeteAsignado": {
+                "Id": 1,
+                "Nombre": "Juan",
+                "Direccion": "San Martín 1",
+                "Telefono": 1111
+            }
         }
     ]
 }

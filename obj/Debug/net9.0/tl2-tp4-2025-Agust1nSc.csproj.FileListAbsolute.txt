@@ -30,3 +30,4 @@ c:\tp 4\tl2-tp4-2025-Agust1nSc\obj\Debug\net9.0\ref\tl2-tp4-2025-Agust1nSc.dll
 C:\tp 4\tl2-tp4-2025-Agust1nSc\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\tp 4\tl2-tp4-2025-Agust1nSc\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\tp 4\tl2-tp4-2025-Agust1nSc\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\tp 4\tl2-tp4-2025-Agust1nSc\obj\Debug\net9.0\tl2-tp4-2025-Agust1nSc.sourcelink.json

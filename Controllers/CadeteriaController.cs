@@ -6,7 +6,16 @@ namespace CadeteriaApi.Controllers
     [Route("api/[controller]")]
     public class CadeteriaController : ControllerBase
     {
-        private Cadeteria _cadeteria = new Cadeteria("MiCadeteria", 123);
+        private Cadeteria _cadeteria;
+        private AccesoADatosJSON _accesoADatos;
+        public CadeteriaController()
+        {
+            var accesoADatos = new AccesoADatosJSON("Models/Cadeteria.json");
+            _cadeteria = accesoADatos.CargarCadeteria();
+
+          
+
+        }
         [HttpGet("GetPedidos")]
         public IActionResult GetPedidos()
         {
@@ -47,7 +56,7 @@ namespace CadeteriaApi.Controllers
         {
             string resultado = _cadeteria.CambiarEstadoPedido(numeroPedido, nuevoEstado);
             if (resultado.Contains("No se cambio el estado")) return NotFound("Pedido no encontrado");
-            return Ok("Estado cambiado correctamente");
+            return Ok("Estado cambiado correctamente a " +nuevoEstado);
         }
 
         [HttpPut("CambiarCadetePedido")]

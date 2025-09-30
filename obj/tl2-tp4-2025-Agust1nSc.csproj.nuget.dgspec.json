@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\tp 4\\tl2-tp4-2025-Agust1nSc\\tl2-tp4-2025-Agust1nSc.csproj": {}
+    "C:\\tp 4\\tl2-tp4-2025-Agust1nSc\\tl2-tp4-2025-Agust1nSc.csproj": {}
   },
   "projects": {
-    "c:\\tp 4\\tl2-tp4-2025-Agust1nSc\\tl2-tp4-2025-Agust1nSc.csproj": {
+    "C:\\tp 4\\tl2-tp4-2025-Agust1nSc\\tl2-tp4-2025-Agust1nSc.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\tp 4\\tl2-tp4-2025-Agust1nSc\\tl2-tp4-2025-Agust1nSc.csproj",
+        "projectUniqueName": "C:\\tp 4\\tl2-tp4-2025-Agust1nSc\\tl2-tp4-2025-Agust1nSc.csproj",
         "projectName": "tl2-tp4-2025-Agust1nSc",
-        "projectPath": "c:\\tp 4\\tl2-tp4-2025-Agust1nSc\\tl2-tp4-2025-Agust1nSc.csproj",
+        "projectPath": "C:\\tp 4\\tl2-tp4-2025-Agust1nSc\\tl2-tp4-2025-Agust1nSc.csproj",
         "packagesPath": "C:\\Users\\Agustin Saccone\\.nuget\\packages\\",
-        "outputPath": "c:\\tp 4\\tl2-tp4-2025-Agust1nSc\\obj\\",
+        "outputPath": "C:\\tp 4\\tl2-tp4-2025-Agust1nSc\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Agustin Saccone\\AppData\\Roaming\\NuGet\\NuGet.Config"
