@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("tl2-tp4-2025-Agust1nSc")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c874424a7a07b6142ea4e065a5374ccd51c8d980")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b8347c1748a9e5454f1d9864981098d3811bef95")]
 [assembly: System.Reflection.AssemblyProductAttribute("tl2-tp4-2025-Agust1nSc")]
 [assembly: System.Reflection.AssemblyTitleAttribute("tl2-tp4-2025-Agust1nSc")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

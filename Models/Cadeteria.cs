@@ -172,7 +172,6 @@ public class Cadeteria
             }
         }
 
-
         if (pedidoEncontrado == null)
         {
 
@@ -204,5 +203,16 @@ public class Cadeteria
             }
         }
         return "No hay cadetes o pedidos disponibles";
+    }
+
+    public void AgregarListaCadetes(List<Cadete> ListaCadetes)
+    {
+        this.cadetes = ListaCadetes;
+
+    }
+
+    public void AgregarListaPedidos(List<Pedidos> listadoPedidos)
+    {
+        this.listadopedidos = listadoPedidos;
     }
 }

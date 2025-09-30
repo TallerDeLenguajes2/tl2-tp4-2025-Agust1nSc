@@ -1,0 +1,6 @@
+{
+    "Nombre": "Mi Cadeteria",
+    "Telefono": 123456,
+    "ListaCadetes": "Cadetes.json",
+    "Listadopedidos": "Pedidos.json"
+}

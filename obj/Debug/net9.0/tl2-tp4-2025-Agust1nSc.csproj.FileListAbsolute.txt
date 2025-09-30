@@ -7,7 +7,6 @@ C:\tp 4\tl2-tp4-2025-Agust1nSc\obj\Debug\net9.0\tl2-tp4-2025-Agust1nSc.MvcApplic
 C:\tp 4\tl2-tp4-2025-Agust1nSc\obj\Debug\net9.0\tl2-tp4-2025-Agust1nSc.MvcApplicationPartsAssemblyInfo.cache
 C:\tp 4\tl2-tp4-2025-Agust1nSc\bin\Debug\net9.0\appsettings.Development.json
 C:\tp 4\tl2-tp4-2025-Agust1nSc\bin\Debug\net9.0\appsettings.json
-C:\tp 4\tl2-tp4-2025-Agust1nSc\bin\Debug\net9.0\Models\Cadeteria.json
 C:\tp 4\tl2-tp4-2025-Agust1nSc\bin\Debug\net9.0\tl2-tp4-2025-Agust1nSc.staticwebassets.endpoints.json
 C:\tp 4\tl2-tp4-2025-Agust1nSc\bin\Debug\net9.0\tl2-tp4-2025-Agust1nSc.exe
 c:\tp 4\tl2-tp4-2025-Agust1nSc\bin\Debug\net9.0\tl2-tp4-2025-Agust1nSc.deps.json
@@ -31,3 +30,6 @@ C:\tp 4\tl2-tp4-2025-Agust1nSc\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.d
 C:\tp 4\tl2-tp4-2025-Agust1nSc\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\tp 4\tl2-tp4-2025-Agust1nSc\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
 C:\tp 4\tl2-tp4-2025-Agust1nSc\obj\Debug\net9.0\tl2-tp4-2025-Agust1nSc.sourcelink.json
+C:\tp 4\tl2-tp4-2025-Agust1nSc\bin\Debug\net9.0\Datos\Cadeteria.json
+C:\tp 4\tl2-tp4-2025-Agust1nSc\bin\Debug\net9.0\Datos\Cadetes.json
+C:\tp 4\tl2-tp4-2025-Agust1nSc\bin\Debug\net9.0\Datos\Pedidos.json
