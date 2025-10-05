@@ -22,6 +22,10 @@ public class Pedidos
         this.CadeteAsignado = cadeteAsignado;
     }
 
+    public Pedidos()
+    {
+    }
+
     public string VerDireccionCliente()
     {
         return "Direccion del cliente: "+Cliente.Direccion+ ",datos de referencia: "+Cliente.Datosreferenciadireccion;

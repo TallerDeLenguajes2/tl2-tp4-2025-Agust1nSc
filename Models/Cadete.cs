@@ -20,7 +20,7 @@ public class Cadete
         
     }
 
-     
-
-    
+    public Cadete()
+    {
+    }
 }

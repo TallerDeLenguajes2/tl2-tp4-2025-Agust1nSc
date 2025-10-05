@@ -17,5 +17,7 @@ public class Cliente
         this.Datosreferenciadireccion = datosreferenciadireccion;
     }
 
-    
+    public Cliente()
+    {
+    }
 }

@@ -24,7 +24,9 @@ public class Cadeteria
         this.Listadopedidos = new List<Pedidos>();
     }
 
-
+    public Cadeteria()
+    {
+    }
 
     public int JornalACobrar(int idCadete)
     {

@@ -9,6 +9,11 @@ public class AccesoADatosCadetes
         if (!File.Exists(ruta)) return new List<Cadete>();
 
         string json = File.ReadAllText(ruta);
-        return JsonSerializer.Deserialize<List<Cadete>>(json);
+
+        
+        return JsonSerializer.Deserialize<List<Cadete>>(json, new JsonSerializerOptions
+        {
+            PropertyNameCaseInsensitive = true
+        }) ?? new List<Cadete>();
     }
 }

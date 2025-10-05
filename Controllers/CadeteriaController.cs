@@ -38,14 +38,24 @@ namespace CadeteriaApi.Controllers
         {
             return Ok(cadeteria.GenerarInformes());
         }
-
         [HttpPost("AgregarPedido")]
-        public IActionResult AgregarPedido(Pedidos pedido)
+        public ActionResult<Pedidos> AgregarPedido([FromBody] Pedidos pedidoRecibido)
         {
-            cadeteria.CrearPedido(pedido);
+        
+            int numero = cadeteria.Listadopedidos.Count + 1;
+
+            var nuevoPedido = new Pedidos
+            {
+                Numero = numero,
+                Observaciones = pedidoRecibido.Observaciones,
+                Estado = "Pendiente"
+            };
+
+            cadeteria.CrearPedido(nuevoPedido);
             ADPedidos.Guardar(cadeteria.Listadopedidos);
-            return Created("Pedido creado con exito: ", pedido);
+
             
+            return Created($"api/Cadeteria/AgregarPedido/{numero}", nuevoPedido);
         }
 
         [HttpPut("AsignarPedido")]

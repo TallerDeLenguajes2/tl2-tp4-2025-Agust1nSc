@@ -6,9 +6,39 @@ public class AccesoADatosCadeteria
 
     public Cadeteria Obtener()
     {
-        if (!File.Exists(ruta)) return null;
+        if (!File.Exists(ruta)) 
+        {
+            // Si no existe el archivo, devolvemos una cadetería vacía
+            return new Cadeteria
+            {
+                Nombre = "Default",
+                Telefono = 0,
+                ListaCadetes = new List<Cadete>(),
+                Listadopedidos = new List<Pedidos>()
+            };
+        }
 
         string json = File.ReadAllText(ruta);
-        return JsonSerializer.Deserialize<Cadeteria>(json);
+
+        // Case-insensitive para evitar problemas con mayúsculas/minúsculas
+        var cadeteria = JsonSerializer.Deserialize<Cadeteria>(json, new JsonSerializerOptions
+        {
+            PropertyNameCaseInsensitive = true
+        });
+
+        // Si la deserialización falla, devolvemos una instancia vacía
+        return cadeteria ?? new Cadeteria
+        {
+            Nombre = "Default",
+            Telefono = 0,
+            ListaCadetes = new List<Cadete>(),
+            Listadopedidos = new List<Pedidos>()
+        };
+    }
+
+    public void Guardar(Cadeteria cadeteria)
+    {
+        string json = JsonSerializer.Serialize(cadeteria, new JsonSerializerOptions { WriteIndented = true });
+        File.WriteAllText(ruta, json);
     }
 }

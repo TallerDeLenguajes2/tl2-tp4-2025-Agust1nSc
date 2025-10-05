@@ -1,0 +1,101 @@
+[
+  {
+    "Estado": "Entregado",
+    "Cliente": {
+      "Nombre": "Carlos",
+      "Direccion": "Bulnes 1028",
+      "Telefono": 381304,
+      "Datosreferenciadireccion": "Casa roja"
+    },
+    "Numero": 100,
+    "Observaciones": "Sin sal",
+    "CadeteAsignado": {
+      "Id": 2,
+      "Nombre": "Ana",
+      "Direccion": "Belgrano 2",
+      "Telefono": 2222
+    }
+  },
+  {
+    "Estado": "Pendiente",
+    "Cliente": null,
+    "Numero": 2,
+    "Observaciones": "string",
+    "CadeteAsignado": null
+  },
+  {
+    "Estado": "Pendiente",
+    "Cliente": null,
+    "Numero": 3,
+    "Observaciones": "string",
+    "CadeteAsignado": null
+  },
+  {
+    "Estado": "Pendiente",
+    "Cliente": null,
+    "Numero": 4,
+    "Observaciones": "string",
+    "CadeteAsignado": null
+  },
+  {
+    "Estado": "Pendiente",
+    "Cliente": null,
+    "Numero": 5,
+    "Observaciones": "string",
+    "CadeteAsignado": null
+  },
+  {
+    "Estado": "Pendiente",
+    "Cliente": null,
+    "Numero": 6,
+    "Observaciones": "string",
+    "CadeteAsignado": null
+  },
+  {
+    "Estado": "Pendiente",
+    "Cliente": null,
+    "Numero": 7,
+    "Observaciones": "string",
+    "CadeteAsignado": null
+  },
+  {
+    "Estado": "Pendiente",
+    "Cliente": null,
+    "Numero": 8,
+    "Observaciones": "string",
+    "CadeteAsignado": null
+  },
+  {
+    "Estado": "Pendiente",
+    "Cliente": null,
+    "Numero": 9,
+    "Observaciones": "string",
+    "CadeteAsignado": null
+  },
+  {
+    "Estado": "Pendiente",
+    "Cliente": null,
+    "Numero": 10,
+    "Observaciones": "HOLAAAAAAAAA",
+    "CadeteAsignado": null
+  },
+  {
+    "Estado": "Pendiente",
+    "Cliente": null,
+    "Numero": 11,
+    "Observaciones": "HOLAAAAAAAAA",
+    "CadeteAsignado": null
+  },
+  {
+    "Estado": "Entregado",
+    "Cliente": null,
+    "Numero": 12,
+    "Observaciones": "HOLAAAAAAAAA",
+    "CadeteAsignado": {
+      "Id": 2,
+      "Nombre": "Ana",
+      "Direccion": "Belgrano 2",
+      "Telefono": 2222
+    }
+  }
+]

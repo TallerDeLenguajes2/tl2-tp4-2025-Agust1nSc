@@ -1,0 +1,14 @@
+[
+    {
+        "Id": 1,
+        "Nombre": "Juan",
+        "Direccion": "San Martín 1",
+        "Telefono": 1111
+    },
+    {
+        "Id": 2,
+        "Nombre": "Ana",
+        "Direccion": "Belgrano 2",
+        "Telefono": 2222
+    }
+]
